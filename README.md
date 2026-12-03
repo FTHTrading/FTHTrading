@@ -1,4 +1,4 @@
-# FTH Trading / UnyKorn LLC
+# UnyKorn LLC
 
 **Non-Custodial Institutional Backend Financial Infrastructure**
 
@@ -48,5 +48,5 @@ Every public repository in this portfolio adheres to strict institutional engine
 ## Commercial Licensing, Integration & Endpoints
 
 - **Hosted MCP Endpoint (x402 / Base USDC):** `https://twin.unykorn.org/mcp`
-- **Enterprise Licensing, White-Label Rails & Integration Desk:** `kevan.burns@fthtrading.com`
-- **Security Disclosures:** `security@fthtrading.com` (or GitHub Private Vulnerability Reporting on any repository)
+- **Enterprise Licensing, White-Label Rails & Integration Desk:** `ops@unykorn.org`
+- **Security Disclosures:** `security@unykorn.org` (or GitHub Private Vulnerability Reporting on any repository)
