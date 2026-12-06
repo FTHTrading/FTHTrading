@@ -18,33 +18,35 @@
 
 ---
 
-## Commercial Backend Infrastructure Catalog (14 Hardened Public Repositories)
+## Institutional Backend Infrastructure Catalog (6 Public Open-Source Rails & 8 Licensed Private Systems)
 
-### 1. x402 & Autonomous Agent Payment Rails
+### 1. Open-Source x402 & Autonomous Agent Payment Rails (Public Repositories)
 | Repository | Architecture & Capability | Verification | License |
 |---|---|---|---|
-| [`genesis402-agent-kit`](https://github.com/FTHTrading/genesis402-agent-kit) | MCP server and x402/MPP pay-per-call agent kit for non-custodial USDC settlement on Base and XRPL with counterparty and sanctions screening. | Docker + CI green | MIT |
-| [`genesis402-plugins`](https://github.com/FTHTrading/genesis402-plugins) | Check-before-you-pay risk and sanctions screening plugins for ElizaOS, Coinbase AgentKit, LangChain, OpenClaw, and Claude Code. | 191/191 tests + CI green | MIT |
-| [`genesis402-stellar-facilitator`](https://github.com/FTHTrading/genesis402-stellar-facilitator) | Non-custodial x402 payment facilitator for Stellar USDC via Soroban auth entries, atomic settlement contract, and Bazaar-style discovery. | 23/23 Soroban tests + CI green | Apache-2.0 |
-| [`btc402-verify`](https://github.com/FTHTrading/btc402-verify) | Zero-dependency cryptographic verifier for btc402 x402 settlement records (Ed25519 signature, key history, canonical digest, Base USDC). | 51/51 zero-install tests | MIT |
-| [`402-truth`](https://github.com/FTHTrading/402-truth) | `genesis402-receipt-v1` specification and zero-dependency offline verifier for Ed25519 signatures, RFC 6962 proofs, and x402 lifecycles. | 21/21 tests + CI green | MIT |
-| [`truth-adapters-`](https://github.com/FTHTrading/truth-adapters-) | Translation-only observation adapters, x402-gated witness gateway, read-only verifier, and MCP server on the frozen truth substrate. | 76/76 zero-dep tests | MIT |
+| [`genesis402-agent-kit`](https://github.com/FTHTrading/genesis402-agent-kit) | MCP server and x402/MPP pay-per-call agent kit for non-custodial USDC settlement on Base and XRPL with counterparty and sanctions screening. | ![CI](https://github.com/FTHTrading/genesis402-agent-kit/actions/workflows/ci.yml/badge.svg) Docker + CodeQL | MIT |
+| [`genesis402-plugins`](https://github.com/FTHTrading/genesis402-plugins) | Check-before-you-pay risk and sanctions screening plugins for ElizaOS, Coinbase AgentKit, LangChain, OpenClaw, and Claude Code. | ![CI](https://github.com/FTHTrading/genesis402-plugins/actions/workflows/ci.yml/badge.svg) 191/191 tests | MIT |
+| [`genesis402-stellar-facilitator`](https://github.com/FTHTrading/genesis402-stellar-facilitator) | Non-custodial x402 payment facilitator for Stellar USDC via Soroban auth entries, atomic settlement contract, and Bazaar-style discovery. | ![CI](https://github.com/FTHTrading/genesis402-stellar-facilitator/actions/workflows/ci.yml/badge.svg) 23/23 Soroban tests | Apache-2.0 |
+| [`btc402-verify`](https://github.com/FTHTrading/btc402-verify) | Zero-dependency cryptographic verifier for btc402 x402 settlement records (Ed25519 signature, key history, canonical digest, Base USDC). | ![CI](https://github.com/FTHTrading/btc402-verify/actions/workflows/ci.yml/badge.svg) 51/51 zero-install tests | MIT |
+| [`402-truth`](https://github.com/FTHTrading/402-truth) | `genesis402-receipt-v1` specification and zero-dependency offline verifier for Ed25519 signatures, RFC 6962 proofs, and x402 lifecycles. | ![Tests](https://github.com/FTHTrading/402-truth/actions/workflows/test.yml/badge.svg) 21/21 tests | MIT |
+| [`truth-adapters-`](https://github.com/FTHTrading/truth-adapters-) | Translation-only observation adapters, x402-gated witness gateway, read-only verifier, and MCP server on the frozen truth substrate. | ![CI](https://github.com/FTHTrading/truth-adapters-/actions/workflows/ci.yml/badge.svg) 76/76 zero-dep tests | MIT |
 
-### 2. Institutional RWA Smart Contracts & DePIN Protocols
+> Private repositories below are maintained under commercial institutional license. Request due-diligence read access or commercial licensing via ops@unykorn.org.
+
+### 2. Institutional RWA Smart Contracts & DePIN Protocols (Private — Commercial License)
 | Repository | Architecture & Capability | Stack | License |
 |---|---|---|---|
-| [`smart-contract-builder`](https://github.com/FTHTrading/smart-contract-builder) | 40+ non-custodial institutional Solidity contracts for ERC-7540/ERC-3643 RWA issuance, compliance registries, treasury policy, and settlement rails. | Solidity / Foundry | MIT |
-| [`poly-avalanche-launch`](https://github.com/FTHTrading/poly-avalanche-launch) | Non-custodial Foundry EVM institutional RWA minting rail for Polygon and Avalanche with OpenZeppelin v5 compliance templates and audit schemas. | Solidity / Foundry | MIT |
-| [`GA-RWA-EDGE`](https://github.com/FTHTrading/GA-RWA-EDGE) | Zero-dependency Solidity RWA infrastructure for edge data centers, QROF equity, PPA-anchored deals, ERC-3643 compliance, 4-eyes custody adapter, and CMBS. | Solidity 0.8.36 | MIT |
-| [`Energy-Token`](https://github.com/FTHTrading/Energy-Token) | Verifiable DePIN solar energy protocol with Chainlink Functions kWh oracle minting, hardware NFT registry, P2P escrow, and DAO timelock. | Solidity / Chainlink | MIT |
+| `smart-contract-builder` | 40+ non-custodial institutional Solidity contracts for ERC-7540/ERC-3643 RWA issuance, compliance registries, treasury policy, and settlement rails. | Solidity / Foundry | MIT |
+| `poly-avalanche-launch` | Non-custodial Foundry EVM institutional RWA minting rail for Polygon and Avalanche with OpenZeppelin v5 compliance templates and audit schemas. | Solidity / Foundry | MIT |
+| `GA-RWA-EDGE` | Zero-dependency Solidity RWA infrastructure for edge data centers, QROF equity, PPA-anchored deals, ERC-3643 compliance, 4-eyes custody adapter, and CMBS. | Solidity 0.8.36 | MIT |
+| `Energy-Token` | Verifiable DePIN solar energy protocol with Chainlink Functions kWh oracle minting, hardware NFT registry, P2P escrow, and DAO timelock. | Solidity / Chainlink | MIT |
 
-### 3. Compliance, Multi-Tenant Control Plane & Simulation Engines
+### 3. Compliance, Multi-Tenant Control Plane & Simulation Engines (Private — Commercial License)
 | Repository | Architecture & Capability | Verification | License |
 |---|---|---|---|
-| [`whitelabel`](https://github.com/FTHTrading/whitelabel) | Multi-tenant institutional control plane reference with PostgreSQL RLS, anti-self-approval quorum policy engine, and SHA-256 audit hash chaining. | 21/21 tests | MIT |
-| [`TEV`](https://github.com/FTHTrading/TEV) | Evidence-gated compliance and refusal engine for RWA tokenization with hash-chained witness ledger, IPFS anchoring, and YAML rulepacks. | 5 TypeScript services + CI green | MIT |
-| [`Genesis`](https://github.com/FTHTrading/Genesis) | Deterministic multi-agent economic simulation engine in Rust (15 crates) with dual-chain cryptographic anchoring, replay verification, and x402 settlement. | `cargo check --workspace` | MIT |
-| [`UnyKorn-Carbon`](https://github.com/FTHTrading/UnyKorn-Carbon) | Portfolio carbon accounting and SREC valuation CLI engine using EPA eGRID and GHG emission factors for private company portfolios. | Typecheck + CLI + CI green | MIT |
+| `whitelabel` | Multi-tenant institutional control plane reference with PostgreSQL RLS, anti-self-approval quorum policy engine, and SHA-256 audit hash chaining. | 21/21 tests | MIT |
+| `TEV` | Evidence-gated compliance and refusal engine for RWA tokenization with hash-chained witness ledger, IPFS anchoring, and YAML rulepacks. | 5 TypeScript services + CI green | MIT |
+| `Genesis` | Deterministic multi-agent economic simulation engine in Rust (15 crates) with dual-chain cryptographic anchoring, replay verification, and x402 settlement. | `cargo check --workspace` | MIT |
+| `UnyKorn-Carbon` | Portfolio carbon accounting and SREC valuation CLI engine using EPA eGRID and GHG emission factors for private company portfolios. | Typecheck + CLI + CI green | MIT |
 
 ---
 
