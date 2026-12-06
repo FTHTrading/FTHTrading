@@ -2,6 +2,8 @@
 
 **Non-Custodial Institutional Backend Financial Infrastructure & Multi-Chain Settlement Rails**
 
+**Verified GitHub Organization:** [`@unykorn-org`](https://github.com/unykorn-org) (DNS-verified: `unykorn.org`, `genesis402.com`, `unykorn.ai`, `digitalgiant.xyz`) · **Sponsors:** [GitHub Sponsors](https://github.com/sponsors/FTHTrading)
+
 > **Rails, Not Vaults.** We operate sovereign L1 record chains, x402 pay-per-call agent payment rails, cryptographic settlement verifiers, ERC-7540/ERC-3643 RWA smart contracts, evidence-gated compliance engines, and multi-tenant institutional control planes directly from GitHub. Build your own frontend on top — we supply the live rails.
 
 ---
