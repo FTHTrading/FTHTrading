@@ -18,13 +18,37 @@
 
 ---
 
+## Quickstart: Use Live Rails in 30 Seconds
+
+### 1. Connect via MCP (`genesis402-mcp@0.4.0`)
+- **Hosted Streamable HTTP (Zero Install):** `https://twin.unykorn.org/mcp`
+- **Local CLI / stdio (npm + Official MCP Registry):**
+  ```bash
+  npx -y genesis402-mcp@0.4.0
+  ```
+- **Claude Code Pre-Transaction Address Check Plugin:**
+  ```text
+  /plugin marketplace add FTHTrading/genesis402-plugins
+  /plugin install genesis402@genesis402
+  ```
+
+### 2. One-Click Settlement & Receipt Verifiers (CLI & GitHub Actions)
+- **Verify `btc402` Settlement Records:**
+  ```bash
+  npx github:FTHTrading/btc402-verify <digest|receipt.json>
+  ```
+  Or in GitHub Actions: `uses: FTHTrading/btc402-verify@main`
+- **Verify `genesis402-receipt-v1` Receipts in CI:** `uses: FTHTrading/402-truth@main`
+
+---
+
 ## Institutional Backend Infrastructure Catalog (6 Public Open-Source Rails & 8 Licensed Private Systems)
 
 ### 1. Open-Source x402 & Autonomous Agent Payment Rails (Public Repositories)
 | Repository | Architecture & Capability | Verification | License |
 |---|---|---|---|
-| [`genesis402-agent-kit`](https://github.com/FTHTrading/genesis402-agent-kit) | MCP server and x402/MPP pay-per-call agent kit for non-custodial USDC settlement on Base and XRPL with counterparty and sanctions screening. | ![CI](https://github.com/FTHTrading/genesis402-agent-kit/actions/workflows/ci.yml/badge.svg) Docker + CodeQL | MIT |
-| [`genesis402-plugins`](https://github.com/FTHTrading/genesis402-plugins) | Check-before-you-pay risk and sanctions screening plugins for ElizaOS, Coinbase AgentKit, LangChain, OpenClaw, and Claude Code. | ![CI](https://github.com/FTHTrading/genesis402-plugins/actions/workflows/ci.yml/badge.svg) 191/191 tests | MIT |
+| [`genesis402-agent-kit`](https://github.com/FTHTrading/genesis402-agent-kit) | `genesis402-mcp@0.4.0` (npm + Official MCP Registry) and x402/MPP pay-per-call agent kit with caller-signed quote guard on Base and XRPL. | ![CI](https://github.com/FTHTrading/genesis402-agent-kit/actions/workflows/ci.yml/badge.svg) Docker + CodeQL | MIT |
+| [`genesis402-plugins`](https://github.com/FTHTrading/genesis402-plugins) | Live Claude Code plugin and framework integrations (ElizaOS, Coinbase AgentKit, LangChain, OpenClaw) for pre-transaction address checks. | ![CI](https://github.com/FTHTrading/genesis402-plugins/actions/workflows/ci.yml/badge.svg) 191/191 tests | MIT |
 | [`genesis402-stellar-facilitator`](https://github.com/FTHTrading/genesis402-stellar-facilitator) | Non-custodial x402 payment facilitator for Stellar USDC via Soroban auth entries, atomic settlement contract, and Bazaar-style discovery. | ![CI](https://github.com/FTHTrading/genesis402-stellar-facilitator/actions/workflows/ci.yml/badge.svg) 23/23 Soroban tests | Apache-2.0 |
 | [`btc402-verify`](https://github.com/FTHTrading/btc402-verify) | Zero-dependency cryptographic verifier for btc402 x402 settlement records (Ed25519 signature, key history, canonical digest, Base USDC). | ![CI](https://github.com/FTHTrading/btc402-verify/actions/workflows/ci.yml/badge.svg) 51/51 zero-install tests | MIT |
 | [`402-truth`](https://github.com/FTHTrading/402-truth) | `genesis402-receipt-v1` specification and zero-dependency offline verifier for Ed25519 signatures, RFC 6962 proofs, and x402 lifecycles. | ![Tests](https://github.com/FTHTrading/402-truth/actions/workflows/test.yml/badge.svg) 21/21 tests | MIT |
@@ -59,7 +83,14 @@ Every public repository in this portfolio adheres to strict institutional engine
 
 ---
 
-## Commercial Licensing & Security Disclosures
+## Commercial Licensing, Sponsorships & Security Disclosures
+
+| Tier | Channel | Access & Scope | Contact / Endpoint |
+|---|---|---|---|
+| **Pay-Per-Call Protocol** | `x402` / Hosted MCP | `$0.001–$0.25` Base USDC (`eip155:8453`) per endpoint call; zero subscription required | `https://genesis402.com/` |
+| **GitHub Sponsors & SLAs** | GitHub Sponsors | Recurring `$25–$5,000/mo` ecosystem, integration desk, rulepack SLA & retainer tiers | `https://github.com/sponsors/FTHTrading` |
+| **Private Repo Evaluation** | Commercial Seat | 30-day read-only evaluation access to licensed RWA, compliance, or carbon repositories | `ops@unykorn.org` |
+| **Enterprise White-Label** | Sovereign VPC License | Full commercial licensing, custom `TEV` rulepacks, ERC-3643/7540 RWA suites & SLA | `ops@unykorn.org` |
 
 - **Enterprise Licensing, White-Label Rails & Integration Desk:** `ops@unykorn.org`
 - **Security Disclosures:** `security@unykorn.org` (or GitHub Private Vulnerability Reporting on any repository)
