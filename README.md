@@ -15,8 +15,9 @@
 | **UnyKorn Record Chain Gate (`eip155:37332`)** | `https://chain.unykorn.ai/gate/` | Two-chain verifiable record & Besu L1 settlement gate |
 | **UnyKorn Record Chain Explorer** | `https://chain.unykorn.ai/explorer` | Live block, transaction, and anchor record explorer (`eip155:37332`) |
 | **Genesis402 Pay-Per-Call Protocol** | `https://genesis402.com/` | 380-route OpenAPI payable catalog over x402 / MPP (micro-USDC on Base `eip155:8453`) |
+| **Genesis402 One** | `https://one.genesis402.com/` | Licensed copies that carry their parent's DNA (patent pending). Run by Genesis402 DAO LLC. [What's proven](https://one.genesis402.com/proven.html) |
 | **Hosted MCP Server** | `https://twin.unykorn.org/mcp` | Live Model Context Protocol endpoint for autonomous AI agent settlement |
-| **ERC-8004 Autonomous Agent Fleet** | `https://twin.unykorn.org/agents` | On-chain verified specialist agents across Base, Stellar, XRPL, and Solana |
+| **ERC-8004 Autonomous Agent Fleet** | `https://twin.unykorn.org/agents` | Agents registered on Base, Solana and the UnyKorn Record Chain |
 
 ---
 
